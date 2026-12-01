@@ -1,4 +1,4 @@
-2026-12-??: Version 1.5.2
+2026-12-01: Version 1.5.2
 - BD-J: don't let IXC calls block disc shutdown
 - BD-J: report the requested stereoscopic mode in the video configuration
 - BD-J: cancel leftover Timer threads when stopping an Xlet
